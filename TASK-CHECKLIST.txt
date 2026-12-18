@@ -1,0 +1,32 @@
+TASK LETTER COMPLETION CHECKLIST
+
+FRONTEND
+[✓] React SPA with Redux state management
+[✓] Reusable single Add/Edit form
+[✓] Image upload and preview
+[✓] Title, description, latitude, longitude and price fields
+[✓] Form validation
+[✓] Hotel cards/list layout (not a table)
+[✓] Card image, title, price and description
+[✓] Search by title
+[✓] Minimum and maximum price filters
+[✓] Pagination
+[✓] Edit and delete actions
+[✓] Delete confirmation and success alert
+[✓] Full hotel detail page
+[✓] Map uses saved coordinates; current location uses Geolocation API
+[✓] React Helmet dynamic metadata
+[✓] Image alt attributes
+[✓] Reusable HotelCard and pagination UI
+
+BACKEND
+[✓] Node.js + Express
+[✓] PostgreSQL database
+[✓] POST /api/hotels with validation and optional image
+[✓] Uploaded image stored on local Node.js server
+[✓] Image path stored in PostgreSQL
+[✓] PUT /api/hotels/:id with optional image replacement
+[✓] DELETE /api/hotels/:id and uploaded image cleanup
+[✓] GET /api/hotels with title and price filters
+[✓] limit and offset pagination
+[✓] Native parameterized SQL; no ORM

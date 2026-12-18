@@ -1,0 +1,8 @@
+Fixes applied:
+1. Corrected fallback hotel image URLs to match files in frontend/public/.
+2. Corrected GET /api/hotels total count so pagination uses all filtered records.
+3. Added GET /api/hotels/:id and updated detail/edit fetching to use it.
+4. Added a successful-deletion popup.
+
+Security: .env and node_modules were intentionally excluded from this ZIP.
+Keep your original backend .env locally; do not share database credentials.
